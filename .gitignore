@@ -1,0 +1,28 @@
+
+# Windows / macOS system files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Log files
+*.log
+
+# Common generated directories
+build/
+dist/
+out/
+
+# Simulation waveform files
+*.vcd
+*.fsdb
+*.wlf
+
+# Common Vivado generated files
+.Xil/
+xsim.dir/
+*.jou
+*.str
