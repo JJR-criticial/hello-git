@@ -12,3 +12,11 @@ This my first projct to manage by Git
 ## Remote Update
 
 This change was made directly on GitHub.
+
+## Git Branch Learning
+
+This section is developed in a separate branch.
+
+Branch name: feature/git-notes
+
+Purpose: Practice Git branch management.
